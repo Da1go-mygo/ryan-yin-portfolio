@@ -66,12 +66,12 @@ const WORKS = [
     video: "https://youtu.be/LRORdtVOStY",
   },
   {
-    id: 2, title: "Embassy Reception Coverage",
+    id: 2, title: "Consulate Reception Coverage",
     subtitle: "Diplomatic Event · Sole Media Representative",
     category: "Event",
     org: "Lion Media Group · Melbourne",
     year: "2026",
-    desc: "Selected as the sole company representative to attend an embassy reception. Independently documented the entire event through photography and video for corporate publicity use.",
+    desc: "Selected as the sole company representative to attend a consulate reception. Independently documented the entire event through photography and video for corporate publicity use.",
     img: IMG_EMBASSY,
     video: "",
   },
@@ -429,13 +429,13 @@ export default function Portfolio() {
           </Reveal>
           {[
             {
-              period: "Mar 2026 — Present", title: "Marketing Specialist",
+              period: "Mar 2026 — Nov 2026", title: "Marketing Specialist",
               company: "TMGM · Sydney, Australia",
               points: [
                 "Acquired 100+ clients through social media and targeted outreach, supporting prospects from initial enquiry through onboarding",
                 "Created posts and videos generating tens of thousands of cumulative views through engaging visuals, clear messaging, and calls to action",
-                "Plan and manage daily content across Meta, TikTok, WeChat, and LinkedIn, from research and scripting to filming, editing, design, and publishing",
-                "Collaborate with sales and compliance on campaigns and educational content, using views, engagement, and enquiries to refine content and support client acquisition",
+                "Planned and managed daily content across Meta, TikTok, WeChat, and LinkedIn, from research and scripting to filming, editing, design, and publishing",
+                "Collaborated with sales and compliance on campaigns and educational content, using views, engagement, and enquiries to refine content and support client acquisition",
               ],
               tag: "Marketing",
             },
@@ -443,10 +443,10 @@ export default function Portfolio() {
               period: "Nov 2025 — Feb 2026", title: "Marketing & Content Intern",
               company: "Lion Media Group · Melbourne, Australia",
               points: [
-                "Grew the WeChat public account through daily, audience-focused publishing; the top article exceeded 200K views",
+                "Grew the WeChat public account through daily, audience-focused publishing; the top article exceeded 240K views",
                 "Produced video content end-to-end, from planning and scripting through filming, editing, and optimisation for digital distribution",
                 "Conducted interviews with key figures and produced feature stories for the company's digital channels",
-                "Coordinated high-profile corporate event coverage and represented the company as the sole on-site media at an embassy reception",
+                "Coordinated high-profile corporate event coverage and represented the company as the sole on-site media at a consulate reception",
               ],
               tag: "Media",
             },
@@ -526,7 +526,7 @@ export default function Portfolio() {
               </Reveal>
               <Reveal delay={0.1}>
                 <p style={{ fontFamily: font.body, fontSize: 15, color: C.mid, lineHeight: 2.1, fontWeight: 300, margin: "0 0 24px" }}>
-                  I believe great content goes beyond visual aesthetics — it requires a deep understanding of the audience. From Shanghai broadcast studios to Melbourne embassy events, every project has been an exercise in cross-cultural communication.
+                  I believe great content goes beyond visual aesthetics — it requires a deep understanding of the audience. From Shanghai broadcast studios to Melbourne consulate events, every project has been an exercise in cross-cultural communication.
                 </p>
               </Reveal>
               <Reveal delay={0.15}>
